@@ -26,7 +26,7 @@
         "@stripe/react-stripe-js": "^1.16.1",
         "@stripe/stripe-js": "^1.46.0",
         "json-to-graphql-query": "^2.2.5",
-        "cookie": "^0.6.0",
+        "cookie": "^0.7.0",
         "encoding": "^0.1.13",
         "isbot": "^3.6.5",
         "jsonwebtoken": "^9",
