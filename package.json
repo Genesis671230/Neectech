@@ -21,7 +21,7 @@
         "@dintero/checkout-web-sdk": "^0.6.3",
         "@react-pdf/renderer": "^3",
         "@rehooks/local-storage": "^2.4.4",
-        "@sendgrid/mail": "^7.7.0",
+        "@sendgrid/mail": "^8.1.5",
         "@splidejs/react-splide": "^0.7.12",
         "@stripe/react-stripe-js": "^1.16.1",
         "@stripe/stripe-js": "^1.46.0",
